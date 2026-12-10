@@ -82,10 +82,10 @@ const kazeDevID = {
 <!-- REALTIME:REPOS:START -->
 | Repository | Description | Language | Stars | Updated |
 | :--- | :--- | :--- | :---: | :---: |
-| [**weabot-ruby**](https://github.com/KazeDevID/weabot-ruby) | Modular WhatsApp Bot in Ruby powered by KazeDevID/baileys-rec-rb with plugin ho... | `Ruby` | 0 | 9d ago |
-| [**whatsapp-web-ruby**](https://github.com/KazeDevID/whatsapp-web-ruby) | WhatsApp Bot & Automation Library for Ruby (Multi-Device, Interactive Buttons, ... | `Ruby` | 1 | 9d ago |
+| [**weabot-ruby**](https://github.com/KazeDevID/weabot-ruby) | Modular WhatsApp Bot in Ruby powered by KazeDevID/baileys-rec-rb with plugin ho... | `Ruby` | 0 | 10d ago |
+| [**whatsapp-web-ruby**](https://github.com/KazeDevID/whatsapp-web-ruby) | WhatsApp Bot & Automation Library for Ruby (Multi-Device, Interactive Buttons, ... | `Ruby` | 1 | 10d ago |
 | [**signal-wwr**](https://github.com/KazeDevID/signal-wwr) | Resilient Signal Protocol repository, session stabilizer, PN/LID lock manager, ... | `JavaScript` | 0 | 11d ago |
-| [**baileys-rec**](https://github.com/KazeDevID/baileys-rec) | Enhanced Baileys with Native Flow Interactive Buttons, WhatsApp Cloud API Proto... | `JavaScript` | 2 | 12d ago |
+| [**baileys-rec**](https://github.com/KazeDevID/baileys-rec) | Enhanced Baileys with Native Flow Interactive Buttons, WhatsApp Cloud API Proto... | `JavaScript` | 2 | 13d ago |
 | [**fruitdrop-auto**](https://github.com/KazeDevID/fruitdrop-auto) | Yeetalk Fruit Merge Auto Drop Bot with real-time detection & floating overlay | `Kotlin` | 0 | 21d ago |
 | [**baileys-rec-bot**](https://github.com/KazeDevID/baileys-rec-bot) | Modern WhatsApp bot built with baileys-rec, modular plugin handler (wabot-aq st... | `JavaScript` | 0 | 27d ago |
 <!-- REALTIME:REPOS:END -->
@@ -98,7 +98,7 @@ const kazeDevID = {
 - Pushed 1 commit to [**KazeDevID/weabot-ruby**](https://github.com/KazeDevID/weabot-ruby) · *11d ago*
 - Created branch in [**KazeDevID/signal-wwr**](https://github.com/KazeDevID/signal-wwr) · *11d ago*
 - Pushed 1 commit to [**KazeDevID/whatsapp-web-ruby**](https://github.com/KazeDevID/whatsapp-web-ruby) · *11d ago*
-- Starred [**KazeDevID/baileys-rec**](https://github.com/KazeDevID/baileys-rec) · *12d ago*
+- Starred [**KazeDevID/baileys-rec**](https://github.com/KazeDevID/baileys-rec) · *13d ago*
 - Starred [**KazeDevID/whatsapp-web-ruby**](https://github.com/KazeDevID/whatsapp-web-ruby) · *21d ago*
 <!-- REALTIME:ACTIVITY:END -->
 
@@ -136,7 +136,7 @@ const kazeDevID = {
 <div align="center">
   <sub>
     <!-- REALTIME:SYNC:START -->
-Last realtime sync: **09 Dec 2026, 17:12 WITA** · Automated via GitHub Actions
+Last realtime sync: **10 Dec 2026, 10:13 WITA** · Automated via GitHub Actions
 <!-- REALTIME:SYNC:END -->
   </sub>
 </div>
