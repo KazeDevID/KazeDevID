@@ -135,7 +135,7 @@ const kazeDevID = {
 <div align="center">
   <sub>
     <!-- REALTIME:SYNC:START -->
-Last realtime sync: **21 Dec 2026, 00:43 WITA** · Automated via GitHub Actions
+Last realtime sync: **21 Dec 2026, 05:00 WITA** · Automated via GitHub Actions
 <!-- REALTIME:SYNC:END -->
   </sub>
 </div>
