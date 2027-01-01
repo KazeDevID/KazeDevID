@@ -95,7 +95,7 @@ const kazeDevID = {
 ### Recent Activity
 
 <!-- REALTIME:ACTIVITY:START -->
-- Actively shipping code across 48 public repositories · *01 Jan 2027, 13:03 WITA*
+- Starred [**anomalyco/blood**](https://github.com/anomalyco/blood) · *2h ago*
 <!-- REALTIME:ACTIVITY:END -->
 
 ---
@@ -132,7 +132,7 @@ const kazeDevID = {
 <div align="center">
   <sub>
     <!-- REALTIME:SYNC:START -->
-Last realtime sync: **01 Jan 2027, 13:03 WITA** · Automated via GitHub Actions
+Last realtime sync: **01 Jan 2027, 22:24 WITA** · Automated via GitHub Actions
 <!-- REALTIME:SYNC:END -->
   </sub>
 </div>
